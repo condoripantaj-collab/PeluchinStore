@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Peluchin Store · Recargas gamer</title>
+<meta name="description" content="Peluchin Store: recargas de diamantes y membresías de Free Fire. Entregas rápidas y atención personalizada por WhatsApp.">
+<link rel="icon" href="assets/logo.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><div class="w">
+<a class="logo" href="#inicio"><img class="lg" alt="Peluchin Store" src="assets/logo.jpg"><span>Peluchin <b>Store</b></span></a>
+<nav><a href="#inicio">Inicio</a><a href="#free-fire">Free Fire</a></nav>
+<button class="cartb" id="cb" style="margin-left:auto">🛒<span id="cn">0</span></button>
+</div></header>
+
+<main class="w">
+<section id="v-inicio">
+<div class="hero">
+<img class="hl" id="hl" alt="Peluchin Store">
+<h1>¡Recarga tus juegos <em>favoritos</em>!</h1>
+<p>Entregas rápidas, atención personalizada y los mejores precios para gamers.</p>
+<div class="search"><input id="q" placeholder="Busca tu videojuego…"><button class="btn" style="border-radius:0" onclick="filt()">Buscar</button></div>
+</div>
+<div class="ban"><div><h3>💎 Diamantes Free Fire desde S/ 2.90</h3><div style="opacity:.85">Pide por WhatsApp · Atención personalizada</div></div><a class="btn" style="background:#fff;color:#4c1d95" href="#free-fire">Recargar ahora</a></div>
+<h2>Videojuegos</h2>
+<div class="grid" id="games"></div>
+<h2>¿Por qué Peluchin Store?</h2>
+<div class="ben">
+<div><b>⚡ Entrega rápida</b><span>Recargas procesadas en minutos.</span></div>
+<div><b>🛡️ Compra segura</b><span>Tu cuenta nunca se comparte, solo usamos tu ID.</span></div>
+<div><b>💬 Atención personal</b><span>Te acompañamos por WhatsApp.</span></div>
+<div><b>🏷️ Buenos precios</b><span>Tarifas pensadas para gamers peruanos.</span></div>
+</div>
+<h2>Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Necesitan mi contraseña?</summary><p>No. Solo necesitamos tu ID de jugador.</p></details>
+<details><summary>¿Cómo pago?</summary><p>Envías tu pedido por WhatsApp y ahí te indicamos cómo pagar.</p></details>
+<details><summary>¿Cuánto demora la recarga?</summary><p>Normalmente unos minutos tras confirmar el pago.</p></details>
+</div>
+</section>
+
+<section id="v-free-fire" hidden>
+<a class="back" href="#inicio">← Volver</a>
+<div class="ban" style="margin-top:14px"><div><h3>🔥 Free Fire · Diamantes y pases</h3><div style="opacity:.85">Elige tu paquete, ingresa tu ID y confirma.</div></div></div>
+<h2>Diamantes</h2><div class="pk" id="pk-d"></div>
+<h2>Membresías</h2><div class="pk" id="pk-p"></div>
+</section>
+</main>
+
+<a class="wa" href="https://wa.me/51925754519" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<footer><div class="w">© Peluchin Store · Recargas de juegos · WhatsApp +51 925754519</div></footer>
+
+<aside class="pan" id="pan">
+<div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:18px">Tu pedido</b><button class="cartb" onclick="tg(0)">✕</button></div>
+<div id="items"></div>
+<div style="display:flex;justify-content:space-between;font-weight:800;font-size:18px"><span>Total</span><span id="tot">S/ 0.00</span></div>
+<input id="pid" placeholder="ID de jugador" inputmode="numeric">
+<div class="err" id="err"></div>
+<button class="btn" onclick="send()">Enviar pedido por WhatsApp</button>
+<small style="color:var(--mut)">Esta es una vista previa de diseño: el pedido aún no se guarda en una base de datos.</small>
+</aside>
+
+<script src="js/app.js"></script>
+</body>
+</html>
